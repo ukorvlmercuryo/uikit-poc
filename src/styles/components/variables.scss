@@ -1,0 +1,15 @@
+/* common scss variables 
+should be imported in any component file
+serves like a theme file
+*/
+
+/* we need to use css variable to ease theming override
+but we map them to scss variables to ease the usage in the components.
+Though it is an optional step, we can use just css variables
+*/
+
+$primary-color: var(--primary-color);
+$secondary-color: var(--secondary-color);
+
+$border-radius-xs: var(--border-radius-xs);
+/* etc... */

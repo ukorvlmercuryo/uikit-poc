@@ -1,0 +1,4 @@
+@import '@ui-kit/styles/button.scss'; // we import only styles we need
+/* overriding any variable we need, only the latest value will be taken to the final css bundle */
+$button-color: red;
+$button-border-radius: 10px;

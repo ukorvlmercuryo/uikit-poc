@@ -1,0 +1,16 @@
+/* styles for input component */
+
+@import './variables.scss';
+/* can be overrided */
+$input-border-color: var(--input-border-color);
+$input-border-radius: var(--input-border-radius);
+
+.input {
+    padding: 10px;
+    border: 1px solid $button-color;
+    border-radius: $button-border-radius;
+}
+
+.input-error {
+    border-color: red;
+}
