@@ -1,6 +1,6 @@
 /* styles for input component */
 
-@import './variables.scss';
+@import '../variables.scss';
 /* can be overrided */
 $input-border-color: var(--input-border-color);
 $input-border-radius: var(--input-border-radius);
